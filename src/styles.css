@@ -926,9 +926,9 @@ p {
 @media (max-width: 760px) {
   .siteHeader {
     align-items: center;
-    gap: 12px;
     grid-template-columns: 1fr auto;
-    padding: 16px;
+    min-height: 64px;
+    padding: 12px 16px;
     position: sticky;
   }
 
@@ -941,32 +941,44 @@ p {
   }
 
   .navLinks {
-    grid-column: 1 / -1;
-    justify-self: center;
-    max-width: 100%;
-    overflow-x: auto;
-  }
-
-  .navLinks a {
-    padding: 8px 9px;
-    white-space: nowrap;
+    display: none;
   }
 
   .section {
-    padding: 72px 18px;
+    padding: 58px 16px;
   }
 
   .hero {
+    gap: 26px;
     min-height: auto;
-    padding-top: 58px;
+    padding-top: 42px;
   }
 
   .hero h1 {
-    font-size: clamp(3.3rem, 19vw, 5.8rem);
+    font-size: clamp(3.1rem, 18vw, 4.85rem);
+    margin-bottom: 16px;
+  }
+
+  .heroLead {
+    font-size: 1.18rem;
+  }
+
+  .heroText,
+  .sectionIntro p:last-child {
+    font-size: 1rem;
   }
 
   .heroVisual {
     min-height: 0;
+  }
+
+  .heroVisual img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .heroStats {
+    grid-template-columns: 1fr;
+    padding: 14px;
   }
 
   .heroActions,
@@ -987,8 +999,93 @@ p {
     grid-template-columns: 1fr;
   }
 
+  .sectionIntro {
+    margin-bottom: 24px;
+  }
+
+  .sectionIntro h2,
+  .authorship h2 {
+    font-size: clamp(2.15rem, 12vw, 3.25rem);
+  }
+
+  .featureCard,
+  .sourceCard,
+  .insightCard,
+  .experimentCard,
+  .reflectionCard,
+  .authorshipCard,
+  .screenshotSlot,
+  .questionCard {
+    padding: 18px;
+  }
+
+  .audiencePanel,
+  .productShowcase,
+  .authorship {
+    gap: 18px;
+  }
+
+  .audiencePanel {
+    padding: 18px;
+  }
+
+  .audiencePanel h3,
+  .productDetails h3 {
+    font-size: clamp(1.55rem, 8vw, 2.1rem);
+  }
+
+  .questionCard p {
+    font-size: 1.18rem;
+  }
+
+  .experimentHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .productImageFrame {
+    margin: 12px;
+    max-height: 320px;
+  }
+
+  .screenshotGrid {
+    gap: 14px;
+  }
+
+  .screenshotSlot {
+    gap: 14px;
+    min-height: 0;
+  }
+
+  .slotMedia {
+    min-height: 0;
+  }
+
+  .slotImage {
+    aspect-ratio: 4 / 3;
+    height: auto;
+  }
+
+  .slotDetails {
+    padding: 0;
+  }
+
+  .slotDetails h3 {
+    font-size: 1.55rem;
+  }
+
   .evidencePanel {
+    gap: 20px;
     padding: 22px;
+  }
+
+  .evidenceLinks {
+    flex-direction: column;
+  }
+
+  .evidenceLinks a {
+    justify-content: center;
+    width: 100%;
   }
 
   .timelineItem {
@@ -997,5 +1094,34 @@ p {
 
   .timelineItem > div:last-child {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 430px) {
+  .brand {
+    font-size: 0.95rem;
+  }
+
+  .brandMark,
+  .themeToggle {
+    height: 36px;
+    width: 36px;
+  }
+
+  .section {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.85rem, 17vw, 4rem);
+  }
+
+  .eyebrow {
+    font-size: 0.68rem;
+  }
+
+  .chips span {
+    width: 100%;
   }
 }
