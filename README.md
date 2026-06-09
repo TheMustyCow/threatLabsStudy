@@ -88,3 +88,5 @@ Recommended settings:
 - Framework preset: Vite
 - Build command: `npm run build`
 - Output directory: `dist`
+
+![](/public/screenshots/readme/main.png)
